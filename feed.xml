@@ -1,23 +1,23 @@
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 <channel>
 <title>Harry Potter And The Chamber Of Secrets</title>
-<link>https://nilltronic.github.io/harryp2/</link>
+<link>https://nilltronic.github.io/</link>
 <description>Harry Potter And The Chamber Of Secrets Audiobook</description>
 <language>en-us</language>
 <itunes:author>J.K. Rowling</itunes:author>
 <itunes:explicit>false</itunes:explicit>
 <itunes:category text="Fiction"/>
-<itunes:image href="https://nilltronic.github.io/harryp2/cover.jpg"/>
+<itunes:image href="https://nilltronic.github.io/cover.jpg"/>
 <image>
-<url>https://nilltronic.github.io/harryp2/cover.jpg</url>
+<url>https://nilltronic.github.io/cover.jpg</url>
 <title>Harry Potter And The Chamber Of Secrets</title>
-<link>https://nilltronic.github.io/harryp2/</link>
+<link>https://nilltronic.github.io/</link>
 </image>
 <item>
 <title>Chapter 1 – The Worst Birthday</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2001%20-%20The%20Worst%20Birthday.mp3" length="3362312" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2001%20-%20The%20Worst%20Birthday.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2001%20-%20The%20Worst%20Birthday.mp3" length="3362312" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2001%20-%20The%20Worst%20Birthday.mp3</guid>
 <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which we are reminded of the happenings during Harry’s first year at Hogwarts, uncle Vernon has a very important dinner guest coming, dinner plans are made, and Harry’s birthday is forgotten again.</description>
 <itunes:duration>18:31</itunes:duration>
@@ -25,8 +25,8 @@
 <item>
 <title>Chapter 2 - Dobby's Warning</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2002%20-%20Dobby's%20Warning.mp3" length="3820016" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2002%20-%20Dobby's%20Warning.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2002%20-%20Dobby's%20Warning.mp3" length="3820016" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2002%20-%20Dobby's%20Warning.mp3</guid>
 <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Dobby, a house elf, arrives in Harry’s room to warn him not to return to Hogwarts, the Dursleys’ dinner party is ruined by Dobby’s antics, and Harry is locked securely in his room.</description>
 <itunes:duration>21:04</itunes:duration>
@@ -34,8 +34,8 @@
 <item>
 <title>Chapter 3 - The Burrow</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2003%20-%20The%20Burrow.mp3" length="5259116" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2003%20-%20The%20Burrow.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2003%20-%20The%20Burrow.mp3" length="5259116" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2003%20-%20The%20Burrow.mp3</guid>
 <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Ron, Fred, and George Weasley break Harry out of his room with the car and whisk him away to the Burrow. Harry helps de-gnome the garden after Mrs. Weasley speaks her mind.</description>
 <itunes:duration>29:04</itunes:duration>
@@ -43,8 +43,8 @@
 <item>
 <title>Chapter 4 - At Flourish and Blotts</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2004%20-%20At%20Flourish%20and%20Blotts.mp3" length="7135724" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2004%20-%20At%20Flourish%20and%20Blotts.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2004%20-%20At%20Flourish%20and%20Blotts.mp3" length="7135724" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2004%20-%20At%20Flourish%20and%20Blotts.mp3</guid>
 <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Harry and the Weasleys receive their required book lists from Hogwarts and go to Diagon Alley via Floo Powder. There Harry arrives in Knockturn Alley, overhears the Malfoys, is found by Hagrid, meets author/teacher Gilderoy Lockhart, and Arthur Weasley and Lucius Malfoy come to blows.</description>
 <itunes:duration>39:29</itunes:duration>
@@ -52,8 +52,8 @@
 <item>
 <title>Chapter 5 - The Whomping Willow</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2005%20-%20The%20Whomping%20Willow.mp3" length="6578660" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2005%20-%20The%20Whomping%20Willow.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2005%20-%20The%20Whomping%20Willow.mp3" length="6578660" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2005%20-%20The%20Whomping%20Willow.mp3</guid>
 <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which the entire Weasley family and Harry cram into the Ford Anglia and drive to King’s Cross Station. Harry and Ron cannot get through to the train and decide to fly the car to Hogwarts. The trip is uneventful until the end, when they lose power and crash into the Whomping Willow.</description>
 <itunes:duration>36:24</itunes:duration>
@@ -61,8 +61,8 @@
 <item>
 <title>Chapter 6 - Gilderoy Lockhart</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2006%20-%20Gilderoy%20Lockhart.mp3" length="5546504" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2006%20-%20Gilderoy%20Lockhart.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2006%20-%20Gilderoy%20Lockhart.mp3" length="5546504" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2006%20-%20Gilderoy%20Lockhart.mp3</guid>
 <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Ron receives a howler, they learn about mandrakes in Herbology, Colin Creevey asks for an autographed photo, Lockhart is the new Defence Against the Dark Arts teacher, and they learn about Cornish Pixies.</description>
 <itunes:duration>30:39</itunes:duration>
@@ -70,8 +70,8 @@
 <item>
 <title>Chapter 7 - Mudbloods and Murmurs</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2007%20-%20Mudbloods%20and%20Murmurs.mp3" length="5131352" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2007%20-%20Mudbloods%20and%20Murmurs.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2007%20-%20Mudbloods%20and%20Murmurs.mp3" length="5131352" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2007%20-%20Mudbloods%20and%20Murmurs.mp3</guid>
 <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Harry begins Quidditch practice, words are exchanged with the Slytherin team, Ron’s spell backfires, Harry and Ron serve detention, and Harry hears a voice.</description>
 <itunes:duration>28:21</itunes:duration>
@@ -79,8 +79,8 @@
 <item>
 <title>Chapter 8 - The Deathday Party</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2008%20-%20The%20Deathday%20Party.mp3" length="5352428" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2008%20-%20The%20Deathday%20Party.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2008%20-%20The%20Deathday%20Party.mp3" length="5352428" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2008%20-%20The%20Deathday%20Party.mp3</guid>
 <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
 <description>In which Harry is caught dripping mud on the carpet by Filch, is taken to Filch’s office, discovers Filch is not a wizard, and Nearly Headless Nick invites him to his Deathday Party which Harry, Ron and Hermione attend on Hallowe’en night. Leaving the party, Harry hears voices again, and following the sound with Ron and Hermione discovers writing on the wall and a petrified Mrs Norris.</description>
 <itunes:duration>29:35</itunes:duration>
@@ -88,8 +88,8 @@
 <item>
 <title>Chapter 9 - The Writing on the Wall</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2009%20-%20The%20Writing%20on%20the%20Wall.mp3" length="6102056" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2009%20-%20The%20Writing%20on%20the%20Wall.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2009%20-%20The%20Writing%20on%20the%20Wall.mp3" length="6102056" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2009%20-%20The%20Writing%20on%20the%20Wall.mp3</guid>
 <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
 <description>In which Harry, Ron and Hermione are questioned about the petrified cat, Hermione asks about the Chamber of Secrets, they return to the scene of the crime, consult Moaning Myrtle, and puzzle about the mystery.</description>
 <itunes:duration>33:45</itunes:duration>
@@ -97,8 +97,8 @@
 <item>
 <title>Chapter 10 - The Rogue Bludger</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2010%20-%20The%20Rogue%20Bludger.mp3" length="6015872" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2010%20-%20The%20Rogue%20Bludger.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2010%20-%20The%20Rogue%20Bludger.mp3" length="6015872" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2010%20-%20The%20Rogue%20Bludger.mp3</guid>
 <pubDate>Sat, 02 Jan 2027 12:00:00 GMT</pubDate>
 <description>In which a note from Lockhart gets Harry, Ron and Hermione into the Restricted Section of the library and a book on making Polyjuice Potion. At the Quidditch match a rogue bludger chases Harry, breaking his arm but not stopping him from getting the snitch. Lockhart’s attempt to heal Harry removes the bones from his arm. Madam Pomfrey begins to heal him, Dobby pays a visit, and Colin Cheevey is petrified.</description>
 <itunes:duration>33:16</itunes:duration>
@@ -106,8 +106,8 @@
 <item>
 <title>Chapter 11 - The Duelling Club</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2011%20-%20The%20Duelling%20Club.mp3" length="7110128" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2011%20-%20The%20Duelling%20Club.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2011%20-%20The%20Duelling%20Club.mp3" length="7110128" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2011%20-%20The%20Duelling%20Club.mp3</guid>
 <pubDate>Sun, 03 Jan 2027 12:00:00 GMT</pubDate>
 <description>In which Harry is cured, goes looking for Ron and Hermione in the girl’s toilet where they are brewing the Polyjuice Potion, Hermione steals the ingredients from Snape’s office when Harry creates a diversion in class. A duelling club is started by Lockhart and Snape during which Harry learns he is a Parselmouth when a snake is conjured up by Malfoy. Rumours fly suggesting that Harry is responsible for the attacks on students, a rumour which is strengthened when he stumbles on the bodies of Justin Finch-Fletchley and Nearly-Headless Nick.</description>
 <itunes:duration>39:21</itunes:duration>
@@ -115,8 +115,8 @@
 <item>
 <title>Chapter 12 - The Polyjuice Potion</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2012%20-%20The%20Polyjuice%20Potion.mp3" length="6510728" type="audio/mpeg"/>
-<guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2012%20-%20The%20Polyjuice%20Potion.mp3</guid>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2012%20-%20The%20Polyjuice%20Potion.mp3" length="6510728" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2012%20-%20The%20Polyjuice%20Potion.mp3</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 GMT</pubDate>
 <description>In which Harry is hauled before Dumbledore, witnesses the phoenix burning, and learns Dumbledore does not suspect him of wrongdoing. Christmas day, presents are opened, the Polyjuice Potion is ready, Crabbe and Goyle are drugged and hair stolen and the potion drunk by Harry, Ron and Hermione. Disguised as Crabbe and Goyle, Ron and Harry quiz Draco Malfoy and find he has nothing to do with the Secret Chamber. Upon returning to the girls’ toilet they find Hermione has taken on cat features.</description>
 <itunes:duration>36:01</itunes:duration>
@@ -124,7 +124,59 @@
 <item>
 <title>Chapter 13 - The Very Secret Diary</title>
 <itunes:author>J.K. Rowling</itunes:author>
-<enclosure url="https://nilltronic.github.io/harryp2/mp3s/Chapter%2013%20-%20The%20Very%20Secret%20Diary.mp3" length="6621104" type="audio/mpeg"/>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2013%20-%20The%20Very%20Secret%20Diary.mp3" length="6621104" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2013%20-%20The%20Very%20Secret%20Diary.mp3</guid>
+<pubDate>Tue, 05 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which Myrtle’s toilet floods, Harry finds Tom Riddle’s diary diary which he shows to a now fur-free Hermione, and they begin a search to discover who the owner was. Lockhart stages a Valentine’s party complete with dwarfs as cupids. That night Harry learns the secret of the diary, goes back in time, and discovers that it was Hagrid who last opened the Chamber of Secrets.</description>
+<itunes:duration>36:38</itunes:duration>
+</item>
+<item>
+<title>Chapter 14 - Cornelius Fudge</title>
+<itunes:author>J.K. Rowling</itunes:author>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2014%20-%20Cornelius%20Fudge.mp3" length="4941056" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2014%20-%20Cornelius%20Fudge.mp3</guid>
+<pubDate>Wed, 06 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which Harry, Ron and Hermione decide not to confront Hagrid, as time passes and there are no more attacks. Second year students choose their courses for the next year, Quidditch practice becomes more frequent, Harry returns to his dormitory to find his belongings ransacked and the diary gone. Harry hears the voice again, Hermione runs to the library, and Gryffindor’s match with Hufflepuff is cancelled when Hermione and another girl are attacked. Harry and Ron visit Hagrid and overhear a conversation between Dumbledore, Fudge, and Lucius Malfoy. Hagrid is taken away and Dumbledore suspended as the Ministry tries to stop the attacks.</description>
+<itunes:duration>27:18</itunes:duration>
+</item>
+<item>
+<title>Chapter 15 - Aragog</title>
+<itunes:author>J.K. Rowling</itunes:author>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2015%20-%20Aragog.mp3" length="5887352" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2015%20-%20Aragog.mp3</guid>
+<pubDate>Thu, 07 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which tension mounts in Hogwarts as everyone fears another attack – except Draco Malfoy, who is enjoying the situation. Acting on Hagrid’s hint about following spiders, Harry and Ron go into the Forbidden Forest, find the Ford Anglia, are captured by huge spiders, learn more about the Chamber of Secrets, and are rescued by the car.</description>
+<itunes:duration>32:33</itunes:duration>
+</item>
+<item>
+<title>Chapter 16 - The Chamber of Secrets</title>
+<itunes:author>J.K. Rowling</itunes:author>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2016%20-%20The%20Chamber%20of%20Secrets.mp3" length="7171580" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2016%20-%20The%20Chamber%20of%20Secrets.mp3</guid>
+<pubDate>Fri, 08 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which the students learn that exams will be held as usual, Ginny acts strangely, Harry and Ron visit Hermione in hospital, find she has the answer to the Chamber’s secret (a basilisk), eavesdrop on the teachers, and learn Ginny has been taken by the monster. Lockhart attempts to flee, but Harry and Ron force him to accompany them to the Chamber via Moaning Myrtle’s toilet to rescue Ginny. They unlock the secret of the entrance. Lockhart attempts to escape by using Ron’s broken wand, but it backfires and blocks the tunnel. Harry goes on alone.</description>
+<itunes:duration>39:41</itunes:duration>
+</item>
+<item>
+<title>Chapter 17 - The Heir of Slytherin</title>
+<itunes:author>J.K. Rowling</itunes:author>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2017%20-%20The%20Heir%20of%20Slytherin.mp3" length="7624748" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2017%20-%20The%20Heir%20of%20Slytherin.mp3</guid>
+<pubDate>Sat, 09 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which Harry finds an unconscious Ginny, meets Tom Riddle (who has had Ginny in his power through the diary), and hears his story. Fawkes the phoenix arrives with the Sorting Hat. Riddle (Voldemort) calls the basilisk to kill Harry, but the phoenix attacks and together they kill it, and by driving a serpent fang through the diary, get rid of Riddle as well.</description>
+<itunes:duration>42:12</itunes:duration>
+</item>
+<item>
+<title>Chapter 18 - Dobby's Reward</title>
+<itunes:author>J.K. Rowling</itunes:author>
+<enclosure url="https://nilltronic.github.io/mp3s/Chapter%2018%20-%20Dobby's%20Reward.mp3" length="5090096" type="audio/mpeg"/>
+<guid>https://nilltronic.github.io/mp3s/Chapter%2018%20-%20Dobby's%20Reward.mp3</guid>
+<pubDate>Sun, 10 Jan 2027 12:00:00 GMT</pubDate>
+<description>In which Harry tells his story to McGonagall and Dumbledore, Ginny and Lockhart are sent to hospital, Lucius Malfoy and Dobby arrive, and Harry tricks Lucius Malfoy into freeing Dobby.</description>
+<itunes:duration>28:07</itunes:duration>
+</item>
+</channel>
+</rss>2013%20-%20The%20Very%20Secret%20Diary.mp3" length="6621104" type="audio/mpeg"/>
 <guid>https://nilltronic.github.io/harryp2/mp3s/Chapter%2013%20-%20The%20Very%20Secret%20Diary.mp3</guid>
 <pubDate>Tue, 05 Jan 2027 12:00:00 GMT</pubDate>
 <description>In which Myrtle’s toilet floods, Harry finds Tom Riddle’s diary diary which he shows to a now fur-free Hermione, and they begin a search to discover who the owner was. Lockhart stages a Valentine’s party complete with dwarfs as cupids. That night Harry learns the secret of the diary, goes back in time, and discovers that it was Hagrid who last opened the Chamber of Secrets.</description>
